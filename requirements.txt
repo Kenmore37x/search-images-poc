@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pillow
+sentence-transformers
+faiss-cpu
+torch
+numpy
+python-multipart
